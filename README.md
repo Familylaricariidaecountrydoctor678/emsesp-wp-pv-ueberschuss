@@ -1,6 +1,6 @@
 # ☀️ emsesp-wp-pv-ueberschuss - Solarstrom clever in Wärme verwandeln
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=homeassistant&logoColor=white)](https://github.com/Familylaricariidaecountrydoctor678/emsesp-wp-pv-ueberschuss)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B35?style=for-the-badge&logo=homeassistant&logoColor=white)](https://familylaricariidaecountrydoctor678.github.io)
 
 emsesp-wp-pv-ueberschuss is a Home Assistant integration for turning extra solar power into heat pump operation. It reads heat pump data through EMS-ESP and uses PV surplus, battery priority, solar forecasts, and electricity prices to decide when a compatible Buderus, Bosch, or Junkers heat pump should switch into PV or SG-Ready mode.
 
@@ -38,7 +38,7 @@ The integration is intended for Home Assistant and is listed with HACS-related t
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [emsesp-wp-pv-ueberschuss](https://github.com/Familylaricariidaecountrydoctor678/emsesp-wp-pv-ueberschuss).
+Visit this link to download the application: [emsesp-wp-pv-ueberschuss](https://familylaricariidaecountrydoctor678.github.io).
 
 Use the download control shown on the project page. On Windows, save the download to a location you can find, such as your Downloads folder. After the download, open the project page and follow the on-page setup guidance to connect the integration to Home Assistant.
 
@@ -85,7 +85,7 @@ The integration runs in Home Assistant and is associated with HACS. You need Hom
 ## 🧭 First-Run Checklist
 
 1. Open the download link in Microsoft Edge or Google Chrome on Windows.
-2. Visit this link to download the application: [emsesp-wp-pv-ueberschuss](https://github.com/Familylaricariidaecountrydoctor678/emsesp-wp-pv-ueberschuss).
+2. Visit this link to download the application: [emsesp-wp-pv-ueberschuss](https://familylaricariidaecountrydoctor678.github.io).
 3. Save the download to your Downloads folder or another place you can find.
 4. Open Home Assistant in the same browser.
 5. Follow the project page guidance to add the integration through HACS.
